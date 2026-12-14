@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q MTPD.zip -d src
+      - run: unzip -q PhoneCleaner.zip -d src
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

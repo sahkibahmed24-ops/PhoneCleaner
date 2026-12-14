@@ -16,9 +16,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: gradle assembleDebug --no-daemon
-        working-directory: src
       - uses: actions/upload-artifact@v4
         with:
-          name: phonecleaner-apk
+          name: PhoneCleaner-apk
           path: src/app/build/outputs/apk/debug/*.apk
